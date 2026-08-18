@@ -1,0 +1,15 @@
+Rohan Joshi
+Frontend React Developer | 2 years frontend UI experience
+==================================================
+
+PROFESSIONAL SUMMARY
+Frontend developer focusing on React single page applications, modern responsive styling, and web accessibility standards.
+
+TECHNICAL SKILLS
+React, JavaScript, HTML5, CSS3, Redux, Tailwind CSS, Git, Figma, Webpack
+
+WORK EXPERIENCE
+- Frontend Engineer - CreativePixel (2022 - Present): Developed user-facing interactive dashboards using React and Tailwind CSS.
+
+EDUCATION
+B.Sc. in Computer Science, Pune University (2022)

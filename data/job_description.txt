@@ -1,0 +1,29 @@
+Job Title: Senior Python Full Stack Developer
+Location: Remote / Hybrid
+Experience Required: 3-5+ years of experience
+
+About the Role:
+We are looking for an experienced Python Full Stack Developer to design, build, and scale high-performance web applications and backend systems. You will collaborate with cross-functional teams to build microservices, robust REST APIs, interactive user interfaces, and automated data pipelines.
+
+Key Responsibilities:
+- Design and develop scalable backend APIs and microservices using Python, FastAPI, and Django.
+- Build clean, responsive, and intuitive frontend interfaces using React, TypeScript, HTML5, and Tailwind CSS.
+- Design, optimize, and manage relational databases using PostgreSQL and MySQL, and caching layers using Redis.
+- Deploy and maintain cloud infrastructure and containerized services on AWS using Docker, Kubernetes, and CI/CD pipelines.
+- Implement comprehensive automated testing using PyTest, unit testing, and maintain high code quality with Git and GitHub Actions.
+- Collaborate in an Agile/Scrum development environment.
+
+Required Skills & Qualifications:
+- 3+ years of professional software development experience.
+- Strong proficiency in Python and backend frameworks (FastAPI, Django, or Flask).
+- Solid experience with modern frontend frameworks (React, JavaScript / TypeScript, HTML5, CSS3).
+- Hands-on experience with SQL databases (PostgreSQL, MySQL) and database optimization.
+- Proficiency with Docker containerization, CI/CD pipelines, and cloud platforms (AWS or GCP).
+- Experience designing and integrating REST APIs and microservices architectures.
+- Strong familiarity with Git version control, Unit Testing / PyTest, and Agile workflows.
+- Solid understanding of Data Structures, Algorithms, and System Design principles.
+
+Nice-to-Have:
+- Experience with GraphQL, Next.js, and Redis caching.
+- Exposure to Machine Learning workflows, Pandas, or OpenAI API integrations.
+- Experience with Kubernetes or Terraform.

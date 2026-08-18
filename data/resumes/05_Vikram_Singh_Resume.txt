@@ -1,0 +1,16 @@
+Vikram Singh
+Cloud DevOps & Python Infrastructure Engineer | 4+ years experience in cloud infrastructure & automation
+==================================================
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 4 years experience specializing in cloud infrastructure, container orchestration, and automated pipelines. Strong scripting background in Python and Bash.
+
+TECHNICAL SKILLS
+Python, AWS, Google Cloud, Docker, Kubernetes, CI/CD, Terraform, Linux, Bash, PostgreSQL, Git, GitHub Actions, Microservices, Prometheus
+
+WORK EXPERIENCE
+- DevOps Engineer - CloudOps Global (2022 - Present): Managed Kubernetes clusters on AWS EKS and created CI/CD automation pipelines using GitHub Actions and Docker.
+- Systems Engineer - Infrastructure Labs (2020 - 2022): Wrote Python automation scripts for server provisioning and PostgreSQL database backups.
+
+EDUCATION
+B.Tech in Information Technology, Delhi Technological University (2020)
